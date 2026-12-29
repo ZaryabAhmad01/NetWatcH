@@ -1,0 +1,18 @@
+[server]
+# Only this computer can open NetWatch. See README before changing this.
+address = "localhost"
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#7C6CFF"
+backgroundColor = "#0B0F1A"
+secondaryBackgroundColor = "#131A2B"
+textColor = "#E6EAF5"
+baseRadius = "0.7rem"
